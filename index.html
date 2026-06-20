@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Flo-Star Plumbing Solutions — Premium Plumbing & Heating in Red Deer, AB. Licensed, locally owned, 24/7 emergency available."/>
+  <meta name="keywords" content="plumbing Red Deer, heating Red Deer, drain cleaning Alberta, water heater service, emergency plumber, Flo-Star"/>
+  <meta property="og:title" content="Flo-Star Plumbing | Precision Engineering for the Home"/>
+  <meta property="og:description" content="Premium Plumbing & Heating Solutions in Red Deer, Alberta. 24/7 emergency service. Locally owned and operated."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:image" content="./screen.png"/>
+  <title>Flo-Star Plumbing | Precision Engineering for the Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Inter:wght@400;600;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "surface-container": "#edeeef",
+            "on-primary": "#ffffff",
+            "tertiary-container": "#131e2f",
+            "secondary-container": "#fed488",
+            "surface": "#f8f9fa",
+            "inverse-on-surface": "#f0f1f2",
+            "surface-container-high": "#e7e8e9",
+            "slate-grey": "#4A5568",
+            "primary": "#00050d",
+            "tertiary": "#00040f",
+            "on-tertiary-container": "#7b869b",
+            "surface-dim": "#d9dadb",
+            "tertiary-fixed-dim": "#bcc7dd",
+            "on-secondary-container": "#785a1a",
+            "error-container": "#ffdad6",
+            "charcoal": "#1A202C",
+            "surface-container-low": "#f3f4f5",
+            "surface-container-highest": "#e1e3e4",
+            "deep-navy": "#0A1F33",
+            "primary-fixed-dim": "#b5c8e3",
+            "surface-tint": "#4d6077",
+            "on-surface": "#191c1d",
+            "on-error": "#ffffff",
+            "background": "#f8f9fa",
+            "secondary": "#775a19",
+            "surface-bright": "#f8f9fa",
+            "outline": "#74777d",
+            "on-secondary": "#ffffff",
+            "surface-variant": "#e1e3e4",
+            "primary-container": "#0a1f33",
+            "inverse-surface": "#2e3132",
+            "inverse-primary": "#b5c8e3",
+            "outline-variant": "#c4c6cd",
+            "warm-white": "#F8F9FA",
+            "on-surface-variant": "#43474c",
+            "on-primary-container": "#7487a0",
+            "metallic-gold": "#C5A059",
+            "surface-container-lowest": "#ffffff",
+            "primary-fixed": "#d1e4ff",
+            "on-background": "#191c1d",
+            "error": "#ba1a1a",
+            "tertiary-fixed": "#d8e3fa",
+            "on-tertiary": "#ffffff",
+            "secondary-fixed-dim": "#e9c176"
+          },
+          borderRadius: {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "2xl": "0.75rem",
+            "full": "9999px"
+          },
+          spacing: {
+            "gutter": "24px",
+            "margin-mobile": "20px",
+            "section-gap-lg": "120px",
+            "unit": "8px",
+            "container-max": "1200px",
+            "section-gap-md": "80px"
+          },
+          fontFamily: {
+            "display-lg-mobile": ["Montserrat", "sans-serif"],
+            "body-md": ["Inter", "sans-serif"],
+            "interactive-lg": ["Montserrat", "sans-serif"],
+            "headline-md": ["Montserrat", "sans-serif"],
+            "display-lg": ["Montserrat", "sans-serif"],
+            "label-caps": ["Inter", "sans-serif"],
+            "headline-lg": ["Montserrat", "sans-serif"],
+            "body-lg": ["Inter", "sans-serif"]
+          },
+          fontSize: {
+            "display-lg-mobile": ["40px", {lineHeight:"48px", letterSpacing:"-0.02em", fontWeight:"700"}],
+            "body-md": ["16px", {lineHeight:"24px", fontWeight:"400"}],
+            "interactive-lg": ["16px", {lineHeight:"20px", fontWeight:"600"}],
+            "headline-md": ["24px", {lineHeight:"32px", fontWeight:"600"}],
+            "display-lg": ["64px", {lineHeight:"72px", letterSpacing:"-0.02em", fontWeight:"700"}],
+            "label-caps": ["12px", {lineHeight:"16px", letterSpacing:"0.1em", fontWeight:"700"}],
+            "headline-lg": ["32px", {lineHeight:"40px", letterSpacing:"-0.01em", fontWeight:"600"}],
+            "body-lg": ["18px", {lineHeight:"28px", fontWeight:"400"}]
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    .luxury-glow { box-shadow: 0 32px 64px -12px rgba(10,31,51,0.1); }
+    .nav-scrolled { box-shadow: 0 4px 20px rgba(10,31,51,0.08); }
+    /* Custom scrollbar */
+    ::-webkit-scrollbar { width: 4px; }
+    ::-webkit-scrollbar-track { background: #0A1F33; }
+    ::-webkit-scrollbar-thumb { background: #C5A059; }
+    /* Testimonial carousel */
+    #t-track { display: flex; transition: transform 0.5s cubic-bezier(0.25,0.1,0.25,1); }
+    .t-slide { min-width: 100%; }
+    /* Dot indicator */
+    .t-dot { width: 8px; height: 8px; border-radius: 9999px; background: rgba(74,85,104,0.3); transition: all 0.3s; cursor: pointer; }
+    .t-dot.active { width: 24px; background: #C5A059; }
+    /* Form states */
+    .form-fields { display: block; }
+    .form-success { display: none; }
+    .form-done .form-fields { display: none; }
+    .form-done .form-success { display: flex; }
+    /* FAQ chevron rotation */
+    details[open] .faq-chevron { transform: rotate(180deg); }
+    .faq-chevron { transition: transform 0.3s; }
+    /* Input focus gold */
+    input:focus, textarea:focus, select:focus { outline: none; border-color: #C5A059 !important; }
+    /* Service card lift */
+    .service-card { transition: transform 0.25s ease, box-shadow 0.25s ease; }
+    .service-card:hover { transform: translateY(-4px); box-shadow: 0 20px 40px rgba(10,31,51,0.12); }
+  </style>
+</head>
+<body class="bg-warm-white text-deep-navy overflow-x-hidden">
+
+<!-- ═══════════════════════════════ NAVIGATION ═══════════════════════════════ -->
+<nav id="main-nav" class="fixed top-0 w-full z-50 bg-white/95 backdrop-blur-sm border-b border-surface-container-high transition-shadow duration-300">
+  <div class="max-w-container-max mx-auto px-gutter h-16 md:h-20 flex items-center justify-between">
+    <!-- Logo -->
+    <a href="#" class="flex items-center h-10 md:h-14 flex-shrink-0">
+      <!-- Replace src with your logo file path, e.g. ./assets/logo.png -->
+      <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAae06K4p8QW0sEifaCukXHk7Gem7i93dO3QhYr9dfjyNAKJjRhGshoWMvhqhsZX0efftVJ8sooxAdXFucLBehBA7GmwjMw_4Gw6pfBBpiMCFNDxLVb5rkISh7Juwuupm1Ny4pPeuX9zxJMng7HUlZQpY7yDm0C_thiKRplQiMrmqVRZZMOdmve4NezHaybuDxKvcVlpSv7_0U-IgI73kPLeuCg6CwqGzexhLIgzB5bSCande9-7GHGa47WA4zQr2H0e_hMV9L3zZM" alt="Flo-Star Plumbing Solutions" class="h-full w-auto object-contain"/>
+    </a>
+    <!-- Desktop links -->
+    <div class="hidden md:flex items-center gap-8">
+      <a href="#services" class="font-label-caps text-label-caps text-deep-navy hover:text-metallic-gold transition-colors">SERVICES</a>
+      <a href="#about" class="font-label-caps text-label-caps text-deep-navy hover:text-metallic-gold transition-colors">ABOUT</a>
+      <a href="#faq" class="font-label-caps text-label-caps text-deep-navy hover:text-metallic-gold transition-colors">FAQ</a>
+      <a href="#testimonials" class="font-label-caps text-label-caps text-deep-navy hover:text-metallic-gold transition-colors">TESTIMONIALS</a>
+    </div>
+    <!-- Right actions -->
+    <div class="flex items-center gap-3 md:gap-6">
+      <a href="tel:4039670772" class="hidden lg:flex items-center gap-2 hover:text-metallic-gold transition-colors">
+        <span class="material-symbols-outlined text-metallic-gold">phone</span>
+        <span class="font-label-caps text-label-caps">403-967-0772</span>
+      </a>
+      <a href="#contact" class="hidden sm:inline-flex items-center bg-deep-navy text-metallic-gold font-interactive-lg text-interactive-lg px-6 py-2 rounded-lg hover:opacity-90 transition-all active:scale-95">Contact Us</a>
+      <!-- Hamburger -->
+      <button id="mobile-toggle" class="md:hidden p-2 text-deep-navy" aria-label="Toggle menu" aria-expanded="false">
+        <span class="material-symbols-outlined" id="mobile-icon">menu</span>
+      </button>
+    </div>
+  </div>
+  <!-- Mobile menu panel -->
+  <div id="mobile-menu" class="hidden md:hidden border-t border-surface-container-high bg-white shadow-lg">
+    <div class="px-gutter py-4 flex flex-col gap-1">
+      <a href="#services" class="mobile-link font-label-caps text-label-caps text-deep-navy hover:text-metallic-gold py-3 border-b border-surface-container-high block transition-colors">SERVICES</a>
+      <a href="#about" class="mobile-link font-label-caps text-label-caps text-deep-navy hover:text-metallic-gold py-3 border-b border-surface-container-high block transition-colors">ABOUT</a>
+      <a href="#faq" class="mobile-link font-label-caps text-label-caps text-deep-navy hover:text-metallic-gold py-3 border-b border-surface-container-high block transition-colors">FAQ</a>
+      <a href="#testimonials" class="mobile-link font-label-caps text-label-caps text-deep-navy hover:text-metallic-gold py-3 border-b border-surface-container-high block transition-colors">TESTIMONIALS</a>
+      <a href="tel:4039670772" class="mobile-link flex items-center gap-2 py-3 border-b border-surface-container-high">
+        <span class="material-symbols-outlined text-metallic-gold text-[20px]">phone</span>
+        <span class="font-label-caps text-label-caps text-deep-navy">403-967-0772</span>
+      </a>
+      <a href="#contact" class="mobile-link mt-2 w-full bg-deep-navy text-metallic-gold font-interactive-lg text-interactive-lg py-3 rounded-lg text-center block">Contact Us</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════ HERO ═══════════════════════════════ -->
+<header class="relative min-h-screen flex items-center pt-24 md:pt-32 overflow-hidden bg-deep-navy">
+  <!-- BG image -->
+  <div class="absolute inset-0 opacity-40 bg-cover bg-center bg-no-repeat" style='background-image:url("https://lh3.googleusercontent.com/aida/AP1WRLt_rBsdesbCqrbQqDIkR00Oo-tJT5C3mHryGu4AHDzucUCwMIoNFa1eTFazQ5UOaC8l3IivHSSQOo8GcMWgNc3S4kyxKXKPSie8aFr7qxHM5plUIutl1UbuHorOeCZY0qAVHR9rZWRFYsBafEqYlrx9sHZzhFudD5Bmn-fH_hGZFlpSFjHlWfKMdH5JoY9YmDxqNMs_yc1zXRo9W7MprpBi2zZ7vWTb8PGk-uEgKr7oHkFI61INVRp7kw");'></div>
+  <div class="absolute inset-0 bg-gradient-to-r from-deep-navy via-deep-navy/80 to-transparent"></div>
+
+  <div class="relative z-10 px-gutter max-w-container-max mx-auto w-full">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center py-12 md:py-20">
+      <!-- Copy -->
+      <div class="max-w-2xl">
+        <div class="flex items-center gap-2 mb-6">
+          <div class="h-[1px] w-12 bg-metallic-gold"></div>
+          <span class="font-label-caps text-label-caps text-metallic-gold">CONCIERGE HOME SERVICES</span>
+        </div>
+        <h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-white mb-6 leading-tight">Precision Engineering<br/>for Your Home.</h1>
+        <p class="font-body-lg text-body-lg text-white/80 mb-10 border-l-2 border-metallic-gold pl-6">Premium Plumbing &amp; Heating Solutions tailored for Red Deer's most discerning homeowners.</p>
+        <div class="flex flex-col sm:flex-row gap-4 mb-8">
+          <a href="#contact" class="bg-metallic-gold text-deep-navy font-interactive-lg text-interactive-lg px-10 py-4 rounded-lg hover:brightness-95 transition-all luxury-glow text-center">GET A FREE QUOTE</a>
+          <a href="#services" class="border border-slate-grey/40 text-white font-interactive-lg text-interactive-lg px-10 py-4 rounded-lg hover:bg-white/5 transition-all text-center">VIEW OUR SERVICES</a>
+        </div>
+        <!-- Rating -->
+        <div class="inline-flex items-center gap-4 bg-white/5 backdrop-blur-sm p-4 rounded-lg border border-white/10">
+          <div class="flex text-metallic-gold">
+            <span class="material-symbols-outlined" style='font-variation-settings:"FILL" 1'>star</span>
+            <span class="material-symbols-outlined" style='font-variation-settings:"FILL" 1'>star</span>
+            <span class="material-symbols-outlined" style='font-variation-settings:"FILL" 1'>star</span>
+            <span class="material-symbols-outlined" style='font-variation-settings:"FILL" 1'>star</span>
+            <span class="material-symbols-outlined" style='font-variation-settings:"FILL" 1'>star</span>
+          </div>
+          <div class="text-white">
+            <p class="font-bold text-body-md">4.9/5 Rating</p>
+            <p class="text-sm text-white/60">from 250+ Happy Homeowners</p>
+          </div>
+        </div>
+      </div>
+      <!-- Hero Form -->
+      <div class="lg:flex justify-end">
+        <form id="hero-form" class="bg-deep-navy/60 backdrop-blur-md p-8 rounded-2xl border border-white/10 w-full max-w-md" novalidate>
+          <h3 class="font-headline-md text-headline-md text-white mb-6">Request Service</h3>
+          <div class="form-fields space-y-4">
+            <div>
+              <label class="font-label-caps text-label-caps text-white/60 mb-2 block">NAME</label>
+              <input name="name" type="text" placeholder="Your Name" required
+                class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white placeholder-white/30 transition-all"/>
+            </div>
+            <div>
+              <label class="font-label-caps text-label-caps text-white/60 mb-2 block">EMAIL</label>
+              <input name="email" type="email" placeholder="your@email.com" required
+                class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white placeholder-white/30 transition-all"/>
+            </div>
+            <div>
+              <label class="font-label-caps text-label-caps text-white/60 mb-2 block">PHONE</label>
+              <input name="phone" type="tel" placeholder="(403) 000-0000" required
+                class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-white placeholder-white/30 transition-all"/>
+            </div>
+            <button type="submit" class="w-full bg-metallic-gold text-deep-navy font-interactive-lg text-interactive-lg py-4 rounded-lg hover:brightness-95 transition-all mt-2">REQUEST SERVICE</button>
+          </div>
+          <!-- Success state -->
+          <div class="form-success flex-col items-center text-center py-6 gap-4">
+            <span class="material-symbols-outlined text-metallic-gold text-5xl" style='font-variation-settings:"FILL" 1'>check_circle</span>
+            <h4 class="font-headline-md text-headline-md text-white">Request Received!</h4>
+            <p class="text-white/70">We'll be in touch within 24 hours.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom bar -->
+  <div class="absolute bottom-0 left-0 w-full bg-deep-navy/90 backdrop-blur-md border-t border-slate-grey/20">
+    <div class="max-w-container-max mx-auto px-gutter py-6 flex flex-wrap justify-between items-center gap-6">
+      <div class="flex items-center gap-4">
+        <span class="material-symbols-outlined text-metallic-gold text-3xl">support_agent</span>
+        <div>
+          <p class="font-label-caps text-label-caps text-white/60">AVAILABILITY</p>
+          <p class="font-semibold text-[18px] text-white tracking-wide">24/7 EMERGENCY SUPPORT</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-4">
+        <span class="material-symbols-outlined text-metallic-gold text-3xl">verified</span>
+        <div>
+          <p class="font-label-caps text-label-caps text-white/60">SERVICE GUARANTEE</p>
+          <p class="font-semibold text-[18px] text-white tracking-wide">LOCALLY OWNED &amp; OPERATED</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-4">
+        <span class="material-symbols-outlined text-metallic-gold text-3xl">call</span>
+        <div>
+          <p class="font-label-caps text-label-caps text-white/60">DIRECT LINE</p>
+          <a href="tel:4039670772" class="font-semibold text-[18px] text-white tracking-wide hover:text-metallic-gold transition-colors">403-967-0772</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ═══════════════════════════════ SERVICES ═══════════════════════════════ -->
+<section id="services" class="py-section-gap-lg bg-surface">
+  <div class="max-w-container-max mx-auto px-gutter">
+    <div class="text-center mb-16">
+      <span class="font-label-caps text-label-caps text-metallic-gold block mb-4">OUR SPECIALIZATIONS</span>
+      <h2 class="font-headline-lg text-headline-lg text-deep-navy mb-4">Precision Solutions for Every Need</h2>
+      <div class="w-20 h-1 bg-metallic-gold mx-auto"></div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Card -->
+      <div class="service-card group bg-white p-8 border border-slate-grey/10 rounded-2xl luxury-glow hover:border-metallic-gold/50 transition-all">
+        <span class="material-symbols-outlined text-metallic-gold text-4xl mb-6 block">plumbing</span>
+        <h3 class="font-headline-md text-headline-md mb-4 text-deep-navy">Plumbing</h3>
+        <p class="font-body-md text-body-md text-slate-grey mb-6">Expert fix for leaking faucets, handles, and fixture replacements with meticulous attention to detail.</p>
+        <a href="#contact" class="font-label-caps text-label-caps text-metallic-gold flex items-center gap-2 group-hover:gap-4 transition-all">
+          GET IN TOUCH <span class="material-symbols-outlined text-sm">arrow_forward</span>
+        </a>
+      </div>
+      <div class="service-card group bg-white p-8 border border-slate-grey/10 rounded-2xl luxury-glow hover:border-metallic-gold/50 transition-all">
+        <span class="material-symbols-outlined text-metallic-gold text-4xl mb-6 block">heat_pump</span>
+        <h3 class="font-headline-md text-headline-md mb-4 text-deep-navy">Gas &amp; Heating</h3>
+        <p class="font-body-md text-body-md text-slate-grey mb-6">Professional installation of gas-fired appliances, unit heaters, and high-efficiency furnaces.</p>
+        <a href="#contact" class="font-label-caps text-label-caps text-metallic-gold flex items-center gap-2 group-hover:gap-4 transition-all">
+          GET IN TOUCH <span class="material-symbols-outlined text-sm">arrow_forward</span>
+        </a>
+      </div>
+      <div class="service-card group bg-white p-8 border border-slate-grey/10 rounded-2xl luxury-glow hover:border-metallic-gold/50 transition-all">
+        <span class="material-symbols-outlined text-metallic-gold text-4xl mb-6 block">cleaning_services</span>
+        <h3 class="font-headline-md text-headline-md mb-4 text-deep-navy">24 Hr Sewer &amp; Drain</h3>
+        <p class="font-body-md text-body-md text-slate-grey mb-6">Advanced drain cleaning machinery to tackle any blockage, anytime. Prompt emergency response.</p>
+        <a href="#contact" class="font-label-caps text-label-caps text-metallic-gold flex items-center gap-2 group-hover:gap-4 transition-all">
+          GET IN TOUCH <span class="material-symbols-outlined text-sm">arrow_forward</span>
+        </a>
+      </div>
+      <div class="service-card group bg-white p-8 border border-slate-grey/10 rounded-2xl luxury-glow hover:border-metallic-gold/50 transition-all">
+        <span class="material-symbols-outlined text-metallic-gold text-4xl mb-6 block">water_heater</span>
+        <h3 class="font-headline-md text-headline-md mb-4 text-deep-navy">Water Heater Service</h3>
+        <p class="font-body-md text-body-md text-slate-grey mb-6">Installation and servicing for all residential and commercial makes and models. Reliability guaranteed.</p>
+        <a href="#contact" class="font-label-caps text-label-caps text-metallic-gold flex items-center gap-2 group-hover:gap-4 transition-all">
+          GET IN TOUCH <span class="material-symbols-outlined text-sm">arrow_forward</span>
+        </a>
+      </div>
+      <div class="service-card group bg-white p-8 border border-slate-grey/10 rounded-2xl luxury-glow hover:border-metallic-gold/50 transition-all lg:col-span-2">
+        <div class="flex flex-col md:flex-row gap-8 items-center">
+          <div class="flex-1">
+            <span class="material-symbols-outlined text-metallic-gold text-4xl mb-6 block">home_work</span>
+            <h3 class="font-headline-md text-headline-md mb-4 text-deep-navy">Building Maintenance</h3>
+            <p class="font-body-md text-body-md text-slate-grey mb-6">Routine maintenance schedules and 24-hour on-call emergency support for commercial and multi-unit residential properties.</p>
+            <a href="#contact" class="font-label-caps text-label-caps text-metallic-gold flex items-center gap-2 group-hover:gap-4 transition-all">
+              GET IN TOUCH <span class="material-symbols-outlined text-sm">arrow_forward</span>
+            </a>
+          </div>
+          <div class="w-full md:w-1/3 h-48 bg-deep-navy rounded-xl overflow-hidden flex items-center justify-center flex-shrink-0">
+            <span class="material-symbols-outlined text-metallic-gold/20 text-8xl">architecture</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════ ABOUT ═══════════════════════════════ -->
+<section id="about" class="py-section-gap-lg bg-deep-navy relative overflow-hidden">
+  <div class="max-w-container-max mx-auto px-gutter relative z-10">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+      <!-- Text -->
+      <div class="space-y-8">
+        <div>
+          <span class="font-label-caps text-label-caps text-metallic-gold block mb-4">ESTABLISHED EXCELLENCE</span>
+          <h2 class="font-headline-lg text-headline-lg text-white mb-6">Plumbing Solutions You Can Trust</h2>
+          <div class="w-20 h-1 bg-metallic-gold mb-8"></div>
+        </div>
+        <p class="font-body-lg text-body-lg text-white/80 leading-relaxed">
+          Flo-Star Plumbing Solutions is a locally owned and operated Plumbing &amp; Heating Company. Our company is dedicated to ensuring prompt and guaranteed service.
+        </p>
+        <p class="font-body-md text-body-md text-white/70">
+          Our highly trained expert technicians pride ourselves on exceptional customer service and fine attention to detail; we specialize in the fields of residential, service, rural, and commercial work. We provide services and products of the highest quality, durability, and reliability at an affordable price.
+        </p>
+        <div class="grid grid-cols-2 gap-6 pt-6">
+          <div class="border-l border-metallic-gold pl-6">
+            <p class="font-headline-lg text-headline-lg text-white mb-1">100%</p>
+            <p class="font-label-caps text-label-caps text-white/60">LOCAL OWNERSHIP</p>
+          </div>
+          <div class="border-l border-metallic-gold pl-6">
+            <p class="font-headline-lg text-headline-lg text-white mb-1">24/7</p>
+            <p class="font-label-caps text-label-caps text-white/60">EMERGENCY ON-CALL</p>
+          </div>
+        </div>
+      </div>
+      <!-- Image + badge -->
+      <div class="relative pb-16 lg:pb-0">
+        <div class="aspect-square bg-slate-grey/20 rounded-2xl p-1 border border-metallic-gold/20">
+          <div class="w-full h-full bg-cover bg-center rounded-xl" style='background-image:url("https://lh3.googleusercontent.com/aida-public/AB6AXuAWdmkRObBNhpaoTzPCBpAAtqoi6VJvq-U3VQXVmUmos2Q6ADpPQT0jCfgSqBBTkotoycxm49U0b1uerCsQ_S8JzPjStePQrMJJL2ejZ_M6sla5IRYnwrsQtjbvKPuGnKyOyDtEnfI9hfi8kU4D_AaKDLIJdNFNsCo7FZ8-2iy2_k1eFFzyknX-1DEUAo86B4iV00zyvMiwhu5HLCQqEoLbV-JNt5HBB4arsHb8tMhIYrJJcVwp55liWvjloprAe1wmi4tsb4RdooE");'></div>
+        </div>
+        <div class="absolute -bottom-4 -left-4 md:-bottom-8 md:-left-8 bg-metallic-gold p-6 md:p-8 rounded-2xl luxury-glow max-w-[220px] md:max-w-[240px]">
+          <span class="material-symbols-outlined text-deep-navy text-4xl mb-2 block">workspace_premium</span>
+          <p class="font-headline-md text-headline-md text-deep-navy leading-tight">Expert Certified Technicians</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════ TESTIMONIALS ═══════════════════════════════ -->
+<section id="testimonials" class="py-section-gap-lg bg-surface">
+  <div class="max-w-container-max mx-auto px-gutter">
+    <div class="flex justify-between items-end mb-16">
+      <div>
+        <span class="font-label-caps text-label-caps text-metallic-gold block mb-4">CLIENT VOICES</span>
+        <h2 class="font-headline-lg text-headline-lg text-deep-navy">What Our Partners Say</h2>
+      </div>
+      <div class="flex gap-4">
+        <button id="prev-slide" aria-label="Previous testimonial" class="w-12 h-12 rounded-full border border-slate-grey/20 flex items-center justify-center hover:border-metallic-gold hover:text-metallic-gold transition-all">
+          <span class="material-symbols-outlined">chevron_left</span>
+        </button>
+        <button id="next-slide" aria-label="Next testimonial" class="w-12 h-12 rounded-full border border-slate-grey/20 flex items-center justify-center hover:border-metallic-gold hover:text-metallic-gold transition-all">
+          <span class="material-symbols-outlined">chevron_right</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Carousel viewport -->
+    <div class="overflow-hidden rounded-2xl" id="t-viewport">
+      <div id="t-track">
+        <!-- Slide 1 -->
+        <div class="t-slide px-1">
+          <div class="bg-white p-10 border border-slate-grey/10 luxury-glow rounded-2xl flex flex-col justify-between relative overflow-hidden min-h-[260px]">
+            <span class="material-symbols-outlined text-metallic-gold/10 text-8xl absolute -top-4 -right-4" style='font-variation-settings:"FILL" 1'>format_quote</span>
+            <div>
+              <div class="flex text-metallic-gold mb-6">
+                <span class="material-symbols-outlined" style='font-variation-settings:"FILL" 1'>star</span>
+                <span class="material-symbols-outlined" style='font-variation-settings:"FILL" 1'>star</span>
+                <span class="material-symbols-outlined" style='font-variation-settings:"FILL" 1'>star</span>
+                <span class="material-symbols-outlined" style='font-variation-settings:"FILL" 1'>star</span>
+                <span class="material-symbols-outlined" style='font-variation-settings:"FILL" 1'>star</span>
+              </div>
+              <p class="font-body-md text-body-md text-slate-grey italic mb-8">"Ricky is incredible at what he does. He literally plumbed my entire house which was riddled with problems. Quality work done quickly and he's a pleasure to be around."</p>
+            </div>
+            <div>
+              <p class="font-semibold text-[18px] text-deep-navy">— Tyler D.</p>
+              <p class="font-label-caps text-label-caps text-slate-grey">Red Deer Resident</p>
+            </div>
+          </div>
+        </div>
+        <!-- Slide 2 (featured) -->
+        <div class="t-slide px-1">
+          <div class="bg-deep-navy p-10 border border-metallic-gold/20 luxury-glow rounded-2xl flex flex-col justify-between relative overflow-hidden min-h-[260px]">
+            <span class="material-symbols-outlined text-metallic-gold/20 text-8xl absolute -top-4 -right-4" style='font-variation-settings:"FILL" 1'>format_quote</span>
+            <div>
+              <div class="flex text-metallic-gold mb-6">
+                <span class="material-symbols-outlined" style='font-variation-settings:"FILL" 1'>star</span>
+                <span class="material-symbols-outlined" style='font-variation-settings:"FILL" 1'>star</span>
+                <span class="material-symbols-outlined" style='font-variation-settings:"FILL" 1'>star</span>
+                <span class="material-symbols-outlined" style='font-variation-settings:"FILL" 1'>star</span>
+                <span class="material-symbols-outlined" style='font-variation-settings:"FILL" 1'>star</span>
+              </div>
+              <p class="font-body-md text-body-md text-white/80 italic mb-8">"Extremely genuine, professional and quick! They are very transparent, and explain things in a way I understand. Flostar saved me money, which is so rare these days."</p>
+            </div>
+            <div>
+              <p class="font-semibold text-[18px] text-metallic-gold">— Sheena P.</p>
+              <p class="font-label-caps text-label-caps text-white/60">Red Deer Resident</p>
+            </div>
+          </div>
+        </div>
+        <!-- Slide 3 -->
+        <div class="t-slide px-1">
+          <div class="bg-white p-10 border border-slate-grey/10 luxury-glow rounded-2xl flex flex-col justify-between relative overflow-hidden min-h-[260px]">
+            <span class="material-symbols-outlined text-metallic-gold/10 text-8xl absolute -top-4 -right-4" style='font-variation-settings:"FILL" 1'>format_quote</span>
+            <div>
+              <div class="flex text-metallic-gold mb-6">
+                <span class="material-symbols-outlined" style='font-variation-settings:"FILL" 1'>star</span>
+                <span class="material-symbols-outlined" style='font-variation-settings:"FILL" 1'>star</span>
+                <span class="material-symbols-outlined" style='font-variation-settings:"FILL" 1'>star</span>
+                <span class="material-symbols-outlined" style='font-variation-settings:"FILL" 1'>star</span>
+                <span class="material-symbols-outlined" style='font-variation-settings:"FILL" 1'>star</span>
+              </div>
+              <p class="font-body-md text-body-md text-slate-grey italic mb-8">"I needed a reno in my bathroom done quickly &amp; with expertise. Ricky &amp; Garrett did the job in the time necessary &amp; did a great job. Very pleased."</p>
+            </div>
+            <div>
+              <p class="font-semibold text-[18px] text-deep-navy">— Judy H.</p>
+              <p class="font-label-caps text-label-caps text-slate-grey">Red Deer Resident</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dot indicators -->
+    <div class="flex justify-center gap-2 mt-8" id="t-dots">
+      <button class="t-dot active" data-index="0" aria-label="Slide 1"></button>
+      <button class="t-dot" data-index="1" aria-label="Slide 2"></button>
+      <button class="t-dot" data-index="2" aria-label="Slide 3"></button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════ FAQ ═══════════════════════════════ -->
+<section id="faq" class="py-section-gap-lg bg-white">
+  <div class="max-w-3xl mx-auto px-gutter">
+    <div class="text-center mb-16">
+      <span class="font-label-caps text-label-caps text-metallic-gold block mb-4">KNOWLEDGE BASE</span>
+      <h2 class="font-headline-lg text-headline-lg text-deep-navy mb-4">Frequently Asked Questions</h2>
+      <div class="w-20 h-1 bg-metallic-gold mx-auto"></div>
+    </div>
+    <div class="space-y-4">
+      <details class="group border-b border-slate-grey/20 pb-4" open>
+        <summary class="flex justify-between items-center cursor-pointer list-none py-4">
+          <span class="font-semibold text-[20px] text-deep-navy pr-4">Do we offer professional drain cleaning services?</span>
+          <span class="material-symbols-outlined text-metallic-gold faq-chevron flex-shrink-0">expand_more</span>
+        </summary>
+        <div class="pt-2 pb-4 text-slate-grey font-body-md leading-relaxed">
+          Yes, we do! At Flostar Plumbing Solutions, our professional drain cleaning services keep your plumbing system running smoothly. Using advanced tools, we quickly clear clogs and prevent backups. Call us today to keep your drains clean and hassle-free!
+        </div>
+      </details>
+      <details class="group border-b border-slate-grey/20 pb-4">
+        <summary class="flex justify-between items-center cursor-pointer list-none py-4">
+          <span class="font-semibold text-[20px] text-deep-navy pr-4">What areas do we cover?</span>
+          <span class="material-symbols-outlined text-metallic-gold faq-chevron flex-shrink-0">expand_more</span>
+        </summary>
+        <div class="pt-2 pb-4 text-slate-grey font-body-md leading-relaxed">
+          We proudly serve Red Deer, Blackfalds, Penhold, Sylvan Lake, Lacombe, and the surrounding Central Alberta areas. We provide comprehensive residential, service, rural, and commercial plumbing and heating support.
+        </div>
+      </details>
+      <details class="group border-b border-slate-grey/20 pb-4">
+        <summary class="flex justify-between items-center cursor-pointer list-none py-4">
+          <span class="font-semibold text-[20px] text-deep-navy pr-4">Do you handle emergency plumbing services?</span>
+          <span class="material-symbols-outlined text-metallic-gold faq-chevron flex-shrink-0">expand_more</span>
+        </summary>
+        <div class="pt-2 pb-4 text-slate-grey font-body-md leading-relaxed">
+          Absolutely. We offer 24/7 emergency on-call services for both residential and commercial clients to ensure that critical issues are addressed immediately before they cause significant property damage.
+        </div>
+      </details>
+      <details class="group border-b border-slate-grey/20 pb-4">
+        <summary class="flex justify-between items-center cursor-pointer list-none py-4">
+          <span class="font-semibold text-[20px] text-deep-navy pr-4">What types of heating systems do you install?</span>
+          <span class="material-symbols-outlined text-metallic-gold faq-chevron flex-shrink-0">expand_more</span>
+        </summary>
+        <div class="pt-2 pb-4 text-slate-grey font-body-md leading-relaxed">
+          We install and service gas-fired appliances, unit heaters, high-efficiency furnaces, and boiler systems. Whether it's a new installation or a repair, our certified technicians ensure everything meets Alberta's safety codes.
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════ CONTACT ═══════════════════════════════ -->
+<section id="contact" class="py-section-gap-lg bg-deep-navy">
+  <div class="max-w-container-max mx-auto px-gutter">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+      <!-- Info -->
+      <div class="lg:col-span-5 text-white">
+        <span class="font-label-caps text-label-caps text-metallic-gold block mb-4">GET IN TOUCH</span>
+        <h2 class="font-headline-lg text-headline-lg mb-10">Available 24/7<br/>For Your Convenience</h2>
+        <div class="space-y-8">
+          <div class="flex items-start gap-4">
+            <span class="material-symbols-outlined text-metallic-gold mt-1">call</span>
+            <div>
+              <p class="font-label-caps text-label-caps text-white/60 mb-1">PHONE</p>
+              <a href="tel:4039670772" class="font-semibold text-[20px] hover:text-metallic-gold transition-colors">(403) 967-0772</a>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <span class="material-symbols-outlined text-metallic-gold mt-1">mail</span>
+            <div>
+              <p class="font-label-caps text-label-caps text-white/60 mb-1">EMAIL</p>
+              <a href="mailto:rickj@flostarplumbing.net" class="font-semibold text-[20px] hover:text-metallic-gold transition-colors break-all">rickj@flostarplumbing.net</a>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <span class="material-symbols-outlined text-metallic-gold mt-1">location_on</span>
+            <div>
+              <p class="font-label-caps text-label-caps text-white/60 mb-1">AREAS COVERED</p>
+              <p class="font-body-md text-body-md text-white/80">Red Deer, Blackfalds, Penhold, Sylvan Lake, Lacombe &amp; Central AB</p>
+            </div>
+          </div>
+        </div>
+        <!-- Map embed -->
+        <div class="mt-12 h-64 rounded-2xl overflow-hidden border border-slate-grey/30 opacity-80">
+          <iframe
+            title="Red Deer, Alberta"
+            src="https://maps.google.com/maps?q=Red+Deer,+Alberta,+Canada&z=12&output=embed"
+            class="w-full h-full border-0 grayscale contrast-125"
+            loading="lazy"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+      <!-- Form -->
+      <div class="lg:col-start-7 lg:col-span-6">
+        <form id="contact-form" class="bg-white p-8 md:p-10 rounded-2xl luxury-glow" novalidate>
+          <h3 class="font-headline-md text-headline-md text-deep-navy mb-8">Request a Free Quote</h3>
+          <div class="form-fields space-y-6">
+            <div>
+              <label class="font-label-caps text-label-caps text-slate-grey mb-2 block">FULL NAME</label>
+              <input name="name" type="text" placeholder="John Doe" required
+                class="w-full border-b-2 border-slate-grey/20 border-t-0 border-x-0 bg-transparent py-2 text-deep-navy placeholder-slate-grey/40 transition-all"/>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <div>
+                <label class="font-label-caps text-label-caps text-slate-grey mb-2 block">EMAIL ADDRESS</label>
+                <input name="email" type="email" placeholder="john@example.com" required
+                  class="w-full border-b-2 border-slate-grey/20 border-t-0 border-x-0 bg-transparent py-2 text-deep-navy placeholder-slate-grey/40 transition-all"/>
+              </div>
+              <div>
+                <label class="font-label-caps text-label-caps text-slate-grey mb-2 block">PHONE NUMBER</label>
+                <input name="phone" type="tel" placeholder="(403) 000-0000" required
+                  class="w-full border-b-2 border-slate-grey/20 border-t-0 border-x-0 bg-transparent py-2 text-deep-navy placeholder-slate-grey/40 transition-all"/>
+              </div>
+            </div>
+            <div>
+              <label class="font-label-caps text-label-caps text-slate-grey mb-2 block">SERVICE NEEDED</label>
+              <select name="service" class="w-full border-b-2 border-slate-grey/20 border-t-0 border-x-0 bg-transparent py-2 text-deep-navy transition-all">
+                <option>Plumbing Service</option>
+                <option>Gas &amp; Heating</option>
+                <option>Sewer &amp; Drain</option>
+                <option>Water Heater</option>
+                <option>Building Maintenance</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div>
+              <label class="font-label-caps text-label-caps text-slate-grey mb-2 block">MESSAGE</label>
+              <textarea name="message" rows="4" placeholder="How can we help you?" required
+                class="w-full border-b-2 border-slate-grey/20 border-t-0 border-x-0 bg-transparent py-2 text-deep-navy placeholder-slate-grey/40 resize-none transition-all"></textarea>
+            </div>
+            <!-- Note: connect to Formspree by adding action="https://formspree.io/f/YOUR_FORM_ID" method="POST" -->
+            <button type="submit" class="w-full bg-deep-navy text-white font-interactive-lg text-interactive-lg py-4 rounded-lg hover:bg-black transition-all">SEND REQUEST</button>
+          </div>
+          <!-- Success state -->
+          <div class="form-success flex-col items-center text-center py-10 gap-4">
+            <span class="material-symbols-outlined text-metallic-gold text-5xl" style='font-variation-settings:"FILL" 1'>check_circle</span>
+            <h4 class="font-headline-md text-headline-md text-deep-navy">Message Sent!</h4>
+            <p class="text-slate-grey">We'll get back to you within 24 hours.</p>
+            <a href="tel:4039670772" class="mt-4 inline-flex items-center gap-2 text-metallic-gold font-label-caps text-label-caps hover:opacity-80 transition-opacity">
+              <span class="material-symbols-outlined text-sm">phone</span> Or call us now: 403-967-0772
+            </a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════ FOOTER ═══════════════════════════════ -->
+<footer class="pt-section-gap-md pb-12 border-t border-slate-grey/10 bg-white text-deep-navy">
+  <div class="max-w-container-max mx-auto px-gutter">
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-16">
+      <div class="md:col-span-4">
+        <div class="flex items-center gap-4 mb-6">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAae06K4p8QW0sEifaCukXHk7Gem7i93dO3QhYr9dfjyNAKJjRhGshoWMvhqhsZX0efftVJ8sooxAdXFucLBehBA7GmwjMw_4Gw6pfBBpiMCFNDxLVb5rkISh7Juwuupm1Ny4pPeuX9zxJMng7HUlZQpY7yDm0C_thiKRplQiMrmqVRZZMOdmve4NezHaybuDxKvcVlpSv7_0U-IgI73kPLeuCg6CwqGzexhLIgzB5bSCande9-7GHGa47WA4zQr2H0e_hMV9L3zZM" alt="Flo-Star Plumbing Solutions" class="h-12 w-auto object-contain"/>
+          <span class="font-headline-md text-headline-md font-bold text-metallic-gold tracking-tight">Flo-Star Plumbing Solutions</span>
+        </div>
+        <p class="font-body-md text-body-md mb-8 max-w-sm text-deep-navy/70">Precision Engineering for the Home. Professional concierge plumbing and heating services serving Central Alberta.</p>
+        <div class="flex gap-4">
+          <a href="https://www.facebook.com/flostar.rd/" target="_blank" rel="noopener" aria-label="Facebook"
+            class="w-10 h-10 rounded-lg bg-deep-navy/5 flex items-center justify-center hover:bg-metallic-gold hover:text-deep-navy transition-all text-deep-navy">
+            <span class="material-symbols-outlined text-[20px]">face_nod</span>
+          </a>
+          <a href="https://www.instagram.com/flostar_plumbing_solutions_ltd/" target="_blank" rel="noopener" aria-label="Instagram"
+            class="w-10 h-10 rounded-lg bg-deep-navy/5 flex items-center justify-center hover:bg-metallic-gold hover:text-deep-navy transition-all text-deep-navy">
+            <span class="material-symbols-outlined text-[20px]">photo_camera</span>
+          </a>
+        </div>
+      </div>
+      <div class="md:col-span-2 md:col-start-6">
+        <h4 class="font-label-caps text-label-caps mb-6 text-deep-navy">SERVICES</h4>
+        <ul class="space-y-4 font-body-md text-deep-navy/70">
+          <li><a href="#services" class="hover:text-metallic-gold transition-colors">Residential Services</a></li>
+          <li><a href="#services" class="hover:text-metallic-gold transition-colors">Commercial Plumbing</a></li>
+          <li><a href="#services" class="hover:text-metallic-gold transition-colors">Emergency Support</a></li>
+          <li><a href="#services" class="hover:text-metallic-gold transition-colors">Water Heaters</a></li>
+        </ul>
+      </div>
+      <div class="md:col-span-2">
+        <h4 class="font-label-caps text-label-caps mb-6 text-deep-navy">COMPANY</h4>
+        <ul class="space-y-4 font-body-md text-deep-navy/70">
+          <li><a href="#about" class="hover:text-metallic-gold transition-colors">About Us</a></li>
+          <li><a href="#testimonials" class="hover:text-metallic-gold transition-colors">Testimonials</a></li>
+          <li><a href="#faq" class="hover:text-metallic-gold transition-colors">FAQ</a></li>
+          <li><a href="#contact" class="hover:text-metallic-gold transition-colors">Contact</a></li>
+        </ul>
+      </div>
+      <div class="md:col-span-3">
+        <h4 class="font-label-caps text-label-caps mb-6 text-deep-navy">SUPPORT</h4>
+        <p class="font-body-md mb-4 text-deep-navy/70">Available 24 hours a day, 7 days a week for Central AB.</p>
+        <a href="tel:4039670772" class="font-headline-md text-headline-md text-metallic-gold hover:opacity-80 transition-opacity">403-967-0772</a>
+        <div class="mt-4">
+          <a href="mailto:rickj@flostarplumbing.net" class="font-body-md text-deep-navy/70 hover:text-metallic-gold transition-colors break-all">rickj@flostarplumbing.net</a>
+        </div>
+      </div>
+    </div>
+    <div class="pt-8 border-t border-slate-grey/10 flex flex-col md:flex-row justify-between items-center gap-4">
+      <p class="font-label-caps text-[10px] text-deep-navy/40">&copy; 2025 FLO-STAR PLUMBING SOLUTIONS LTD. ALL RIGHTS RESERVED.</p>
+      <div class="flex gap-8">
+        <a href="#" class="font-label-caps text-[10px] text-deep-navy/40 hover:text-metallic-gold transition-colors">PRIVACY POLICY</a>
+        <a href="#" class="font-label-caps text-[10px] text-deep-navy/40 hover:text-metallic-gold transition-colors">TERMS OF SERVICE</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════ JAVASCRIPT ═══════════════════════════════ -->
+<script>
+  // ── Mobile nav ──────────────────────────────────────────────────────────────
+  const mainNav    = document.getElementById('main-nav');
+  const mobileToggle = document.getElementById('mobile-toggle');
+  const mobileIcon   = document.getElementById('mobile-icon');
+  const mobileMenu   = document.getElementById('mobile-menu');
+  let menuOpen = false;
+
+  mobileToggle.addEventListener('click', () => {
+    menuOpen = !menuOpen;
+    mobileMenu.classList.toggle('hidden', !menuOpen);
+    mobileIcon.textContent = menuOpen ? 'close' : 'menu';
+    mobileToggle.setAttribute('aria-expanded', menuOpen);
+  });
+
+  document.querySelectorAll('.mobile-link').forEach(link => {
+    link.addEventListener('click', () => {
+      menuOpen = false;
+      mobileMenu.classList.add('hidden');
+      mobileIcon.textContent = 'menu';
+      mobileToggle.setAttribute('aria-expanded', false);
+    });
+  });
+
+  // Nav scroll shadow
+  window.addEventListener('scroll', () => {
+    mainNav.classList.toggle('nav-scrolled', window.scrollY > 30);
+  }, { passive: true });
+
+  // ── Testimonials carousel ────────────────────────────────────────────────────
+  const track  = document.getElementById('t-track');
+  const dots   = document.querySelectorAll('.t-dot');
+  const total  = 3;
+  let current  = 0;
+  let timer    = null;
+
+  function goTo(n) {
+    current = ((n % total) + total) % total;
+    track.style.transform = `translateX(-${current * 100}%)`;
+    dots.forEach((d, i) => d.classList.toggle('active', i === current));
+  }
+
+  document.getElementById('prev-slide').addEventListener('click', () => { goTo(current - 1); resetTimer(); });
+  document.getElementById('next-slide').addEventListener('click', () => { goTo(current + 1); resetTimer(); });
+  dots.forEach(dot => dot.addEventListener('click', () => { goTo(+dot.dataset.index); resetTimer(); }));
+
+  function resetTimer() {
+    clearInterval(timer);
+    timer = setInterval(() => goTo(current + 1), 6000);
+  }
+
+  // Pause on hover
+  const tSection = document.getElementById('testimonials');
+  tSection.addEventListener('mouseenter', () => clearInterval(timer));
+  tSection.addEventListener('mouseleave', resetTimer);
+
+  resetTimer();
+
+  // Touch/swipe on carousel
+  let touchStartX = 0;
+  track.addEventListener('touchstart', e => { touchStartX = e.touches[0].clientX; }, { passive: true });
+  track.addEventListener('touchend', e => {
+    const dx = e.changedTouches[0].clientX - touchStartX;
+    if (Math.abs(dx) > 50) { goTo(dx < 0 ? current + 1 : current - 1); resetTimer(); }
+  });
+
+  // ── Form handling ────────────────────────────────────────────────────────────
+  function handleForm(formId) {
+    const form = document.getElementById(formId);
+    if (!form) return;
+
+    form.addEventListener('submit', async e => {
+      e.preventDefault();
+
+      // Validate required fields
+      let valid = true;
+      form.querySelectorAll('[required]').forEach(el => {
+        const empty = !el.value.trim();
+        el.style.borderColor = empty ? '#ba1a1a' : '';
+        if (empty) valid = false;
+      });
+      if (!valid) return;
+
+      // Email format check
+      const emailEl = form.querySelector('[type="email"]');
+      if (emailEl && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailEl.value)) {
+        emailEl.style.borderColor = '#ba1a1a';
+        return;
+      }
+
+      const btn = form.querySelector('[type="submit"]');
+      btn.textContent = 'SENDING...';
+      btn.disabled = true;
+
+      // ── To send real emails, create a free account at formspree.io,
+      //    get your form ID, and add:  action="https://formspree.io/f/YOUR_ID" method="POST"
+      //    to the <form> tag. The JS below can then be replaced with native form submit.
+      await new Promise(r => setTimeout(r, 900)); // simulate network
+
+      form.classList.add('form-done');
+      btn.textContent = 'SEND REQUEST';
+      btn.disabled = false;
+    });
+  }
+
+  handleForm('hero-form');
+  handleForm('contact-form');
+</script>
+</body>
+</html>
